@@ -39,7 +39,7 @@ const start = async () => {
 };
 
 const fuse=new Fuse(products,{
-  keys:["name","company","featured","price"],
+  keys:["name","company","featured"],
   threshold: 0.3
 });
 
@@ -51,4 +51,5 @@ app.get("/search",(req,res) => {
 const result =fuse.search(query);
 res.json(result.map(r=>r.item))
 });
+
 start();

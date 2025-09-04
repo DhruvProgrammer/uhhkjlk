@@ -23,5 +23,11 @@
         "price":15400,
         "featured":true,
         "company":"mi"
+    },
+    {
+        "name":"note z pro",
+        "price":16000,
+        "featured":true,
+        "company":"realme"
     }
 ]
