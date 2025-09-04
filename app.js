@@ -39,14 +39,14 @@ const start = async () => {
 };
 
 const fuse=new Fuse(products,{
-  keys:["name","compnay"],
+  keys:["name","company","featured","price"],
   threshold: 0.3
 });
 
 app.get("/search",(req,res) => {
   const query=req.query.q;
   if(!query){
-    return res.status(400).json({error: "provide a serch  query"})
+    return res.status(400).json({error: "provide a valid search query"})
   } 
 const result =fuse.search(query);
 res.json(result.map(r=>r.item))
